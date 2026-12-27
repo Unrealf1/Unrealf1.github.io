@@ -29,6 +29,50 @@
     <div class="main">
     <div class="tilesWrap">
         <li class="tile">
+            <h2>08</h2>
+            <h3>Password guessing game</h3>
+            <p>
+                Guess which of two words is more popular as a password.
+            </p>
+            <div class="buttonWrap">
+                <button onclick="window.location.href='https://pgames.bukreev.org/';">Play</button>
+            </div>
+            <button class="help-note-circle" onclick="openModal('PGames-modal')">
+                <p>?</p>
+            </button>
+            <div class="modal" id="PGames-modal">
+                <div class="tile-desc" id="PGames-modal-content">
+                    <div class="close-button-container">
+                        <button class="modal-close" onclick="closeModal('PGames-modal')">X</button>
+                    </div>
+                    <table class="squestion-answer">
+                        <colgroup>
+                            <col>
+                            <col>
+                        </colgroup>
+                        <tr>
+                            <td>Why?</td>
+                            <td>
+                                People are terrible at choosing passwords. Other people are terrible at keeping these passwords protected. So we have an enormous treasure trove of data on leaked passwords... Let's make a game out of this!
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>When?</td>
+                            <td>From idea to published game from autumn to early winter of 2026</td>
+                        </tr>
+                        <tr>
+                            <td>What is used?</td>
+                            <td>
+                                My first published personal project, where LLMs were used extensively. At this point, I still really don't like them on so many levels, but wanted to try them out. At least most of the helping was done by local qwen models.
+                                Static raw html and js, simple python backend using fastapi
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </li>
+        <li class="tile">
             <h2>07</h2>
             <h3>Maze generator and solver</h3>
             <p>
